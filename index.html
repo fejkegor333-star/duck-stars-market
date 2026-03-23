@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Купить звёзды Telegram дёшево — Duck Stars Market | Звёзды, Premium, Подарки</title>
+    <meta name="description" content="Купить звёзды Телеграм по самой низкой цене — от 1.42₽ за звезду. Telegram Premium от 1099₽. Мгновенная доставка, оплата картой и СБП.">
+    <meta name="keywords" content="купить звёзды телеграм, купить звезды telegram, звёзды телеграм дёшево, telegram stars купить, telegram premium купить, купить премиум телеграм, подарки телеграм, продать звёзды телеграм, duck stars market">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Duck Stars Market — Купить звёзды Telegram дёшево">
+    <meta property="og:description" content="Самые дешёвые звёзды Telegram от 1.42₽. Premium от 1099₽. Мгновенная доставка.">
+    <meta property="og:site_name" content="Duck Stars Market">
+    <meta property="og:locale" content="ru_RU">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Duck Stars Market — Купить звёзды Telegram дёшево">
+    <meta name="twitter:description" content="Звёзды Telegram от 1.42₽. Premium от 1099₽. Мгновенная доставка.">
+
+    <!-- #33 Favicon SVG -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⭐</text></svg>">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Organization","name":"Duck Stars Market","description":"Покупка и продажа звёзд Telegram, Premium подписок и подарков по самым низким ценам","sameAs":["https://t.me/DuckStarsMarket","https://t.me/DuckStarsMarket_bot"]}
+    </script>
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Как купить звёзды Telegram?","acceptedAnswer":{"@type":"Answer","text":"Откройте бота @DuckStarsMarket_bot, запустите мини-приложение, введите username, выберите количество звёзд и оплатите."}},{"@type":"Question","name":"Как быстро приходят звёзды?","acceptedAnswer":{"@type":"Answer","text":"1–5 минут после оплаты."}},{"@type":"Question","name":"Это безопасно?","acceptedAnswer":{"@type":"Answer","text":"Да. Мы не запрашиваем пароль от аккаунта."}},{"@type":"Question","name":"Можно ли продать звёзды?","acceptedAnswer":{"@type":"Answer","text":"Да, в боте есть раздел продажи звёзд."}},{"@type":"Question","name":"Какие способы оплаты?","acceptedAnswer":{"@type":"Answer","text":"Карты Visa/MC/МИР и СБП."}}]}
+    </script>
+</head>
+<body>
+
+    <!-- #16 Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader__inner">
+            <svg class="preloader__star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <span class="preloader__text">DUCK STARS</span>
+        </div>
+    </div>
+
+    <canvas id="particles"></canvas>
+
+    <!-- #20 Promo Banner -->
+    <div class="promo-banner" id="promoBanner">
+        <div class="container promo-banner__inner">
+            <span class="promo-banner__text">
+                <i data-lucide="flame" class="icon-sm"></i>
+                Скидка <strong>15%</strong> на первую покупку —
+            </span>
+            <span class="promo-banner__timer" id="promoTimer">00:00:00</span>
+            <button class="promo-banner__close" id="promoClose" aria-label="Закрыть">
+                <i data-lucide="x" class="icon-sm"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header__logo">
+                <svg class="header__logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <span class="header__brand">DUCK STARS</span>
+            </div>
+            <nav class="header__nav">
+                <a href="#services">Услуги</a>
+                <a href="#compare">Цены</a>
+                <a href="#advantages">Почему мы</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+            <a href="https://t.me/DuckStarsMarket_bot" class="header__cta" target="_blank" rel="noopener">
+                <i data-lucide="send" class="icon-sm"></i>
+                Открыть бота
+            </a>
+            <button class="header__burger" aria-label="Меню"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <div class="mobile-menu">
+        <nav class="mobile-menu__nav">
+            <a href="#services">Услуги</a>
+            <a href="#compare">Цены</a>
+            <a href="#advantages">Почему мы</a>
+            <a href="#faq">FAQ</a>
+            <a href="https://t.me/DuckStarsMarket_bot" class="mobile-menu__cta" target="_blank" rel="noopener">Открыть бота</a>
+        </nav>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero__row">
+                <div class="hero__content" data-animate="fade-up">
+                    <div class="hero__badge">
+                        <i data-lucide="trending-down" class="icon-xs"></i>
+                        Самые низкие цены на рынке
+                    </div>
+                    <h1 class="hero__title">DUCK<br>STARS</h1>
+                    <p class="hero__subtitle">Покупай и продавай звёзды Telegram, Premium подписки и подарки — <span class="gradient-text">быстро, дёшево, безопасно</span></p>
+                    <div class="hero__price">
+                        <i data-lucide="star" class="icon-sm icon-yellow"></i>
+                        <span>1 звезда ≈ <strong>1.42 ₽</strong></span>
+                    </div>
+                    <div class="hero__buttons">
+                        <a href="https://t.me/DuckStarsMarket_bot" class="btn btn--primary" target="_blank" rel="noopener">
+                            <i data-lucide="send" class="icon-sm"></i>
+                            Открыть бота
+                        </a>
+                        <a href="https://t.me/DuckStarsMarket" class="btn btn--secondary" target="_blank" rel="noopener">
+                            <i data-lucide="megaphone" class="icon-sm"></i>
+                            Наш канал
+                        </a>
+                    </div>
+                    <div class="hero__stats">
+                        <div class="hero__stat" data-animate="fade-up" data-delay="200">
+                            <span class="hero__stat-number" data-count="10000">0</span>
+                            <span class="hero__stat-label">Клиентов</span>
+                        </div>
+                        <div class="hero__stat" data-animate="fade-up" data-delay="400">
+                            <span class="hero__stat-number" data-count="50000">0</span>
+                            <span class="hero__stat-label">Заказов выполнено</span>
+                        </div>
+                        <div class="hero__stat" data-animate="fade-up" data-delay="600">
+                            <span class="hero__stat-number" data-count="5">0</span>
+                            <span class="hero__stat-label">Минут — среднее время</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero__phone" data-animate="fade-up" data-delay="300">
+                    <div class="phone-mockup">
+                        <div class="phone-mockup__frame">
+                            <div class="phone-mockup__notch"></div>
+                            <div class="phone-mockup__screen">
+                                <img src="photo_2026-03-22_23-50-15.jpg" alt="Duck Stars — покупка звёзд Telegram" class="phone-mockup__img active">
+                                <img src="photo_2026-03-22_23-50-16.jpg" alt="Duck Stars — покупка Telegram Premium" class="phone-mockup__img">
+                                <img src="photo_2026-03-23_14-10-56.jpg" alt="Duck Stars — меню бота" class="phone-mockup__img">
+                            </div>
+                        </div>
+                        <div class="phone-mockup__dots">
+                            <span class="phone-mockup__dot active"></span>
+                            <span class="phone-mockup__dot"></span>
+                            <span class="phone-mockup__dot"></span>
+                        </div>
+                        <div class="phone-mockup__glow"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero__glow"></div>
+    </section>
+
+    <!-- Live Stats + Purchase Ticker -->
+    <section class="live-stats">
+        <div class="container">
+            <div class="live-stats__counter" id="liveCounter">
+                <span class="live-stats__pulse"></span>
+                <i data-lucide="activity" class="icon-sm"></i>
+                <span>За последний час куплено <strong id="liveCount">1 247</strong> звёзд</span>
+            </div>
+        </div>
+        <div class="purchase-ticker" id="purchaseTicker">
+            <div class="purchase-ticker__track" id="tickerTrack"></div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title" data-animate="fade-up">Наши <span class="gradient-text">услуги</span></h2>
+            <p class="section-subtitle" data-animate="fade-up" data-delay="100">Всё для Telegram в одном месте</p>
+            <div class="services__grid">
+                <div class="service-card tilt-card" data-animate="fade-up" data-delay="100">
+                    <div class="service-card__icon-wrap service-card__icon-wrap--yellow"><i data-lucide="star" class="icon-lg"></i></div>
+                    <h3 class="service-card__title">Покупка звёзд</h3>
+                    <p class="service-card__desc">Покупай звёзды в один клик. Мгновенное пополнение картами и СБП.</p>
+                    <div class="service-card__chips">
+                        <span class="chip">100</span><span class="chip">250</span><span class="chip">500</span><span class="chip">1 000</span><span class="chip">5 000</span>
+                    </div>
+                </div>
+                <div class="service-card tilt-card" data-animate="fade-up" data-delay="200">
+                    <div class="service-card__icon-wrap service-card__icon-wrap--blue"><i data-lucide="crown" class="icon-lg"></i></div>
+                    <h3 class="service-card__title">Telegram Premium</h3>
+                    <p class="service-card__desc">Premium подписки по лучшим ценам. Выбирай свой план.</p>
+                    <div class="service-card__prices">
+                        <div class="price-row"><span>3 месяца</span><span class="price-row__value">1 099 ₽</span></div>
+                        <div class="price-row"><span>6 месяцев</span><span class="price-row__value">1 399 ₽</span></div>
+                        <div class="price-row"><span>1 год</span><span class="price-row__value">2 539 ₽</span></div>
+                    </div>
+                </div>
+                <div class="service-card tilt-card" data-animate="fade-up" data-delay="300">
+                    <div class="service-card__icon-wrap service-card__icon-wrap--pink"><i data-lucide="gift" class="icon-lg"></i></div>
+                    <h3 class="service-card__title">Подарки</h3>
+                    <p class="service-card__desc">Покупка и продажа подарков Telegram по выгодным ценам.</p>
+                    <div class="service-card__tag">Маркет подарков</div>
+                </div>
+                <div class="service-card tilt-card" data-animate="fade-up" data-delay="400">
+                    <div class="service-card__icon-wrap service-card__icon-wrap--green"><i data-lucide="arrow-left-right" class="icon-lg"></i></div>
+                    <h3 class="service-card__title">Продажа звёзд</h3>
+                    <p class="service-card__desc">Продавай звёзды по лучшему курсу. Вывод на карту или СБП.</p>
+                    <div class="service-card__tag">Лучший курс</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- #6 Calculator -->
+    <section class="calculator" id="calculator">
+        <div class="container">
+            <h2 class="section-title" data-animate="fade-up">Калькулятор <span class="gradient-text">стоимости</span></h2>
+            <p class="section-subtitle" data-animate="fade-up" data-delay="100">Узнай сколько стоит прямо сейчас</p>
+            <div class="calc-card" data-animate="fade-up" data-delay="200">
+                <div class="calc-card__input-group">
+                    <label class="calc-card__label" for="calcInput">Количество звёзд</label>
+                    <input type="number" id="calcInput" class="calc-card__input" value="1000" min="1" max="1000000">
+                    <div class="calc-card__chips">
+                        <button class="calc-chip" data-value="100">100</button>
+                        <button class="calc-chip" data-value="500">500</button>
+                        <button class="calc-chip active" data-value="1000">1 000</button>
+                        <button class="calc-chip" data-value="5000">5 000</button>
+                        <button class="calc-chip" data-value="10000">10 000</button>
+                    </div>
+                </div>
+                <div class="calc-card__result">
+                    <div class="calc-card__row">
+                        <span class="calc-card__row-label">Duck Stars</span>
+                        <span class="calc-card__row-value" id="calcOur">1 420 ₽</span>
+                    </div>
+                    <div class="calc-card__row calc-card__row--muted">
+                        <span class="calc-card__row-label">Официальный Telegram</span>
+                        <span class="calc-card__row-value" id="calcOfficial">1 990 ₽</span>
+                    </div>
+                    <div class="calc-card__savings">
+                        <i data-lucide="piggy-bank" class="icon-sm"></i>
+                        Экономия: <strong id="calcSaving">570 ₽</strong> <span id="calcPercent">(29%)</span>
+                    </div>
+                </div>
+                <a href="https://t.me/DuckStarsMarket_bot" class="btn btn--primary btn--lg calc-card__btn" target="_blank" rel="noopener">
+                    <i data-lucide="send" class="icon-sm"></i>
+                    Купить сейчас
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- #2 Price Comparison -->
+    <section class="compare" id="compare">
+        <div class="container">
+            <h2 class="section-title" data-animate="fade-up">Сравни <span class="gradient-text">цены</span></h2>
+            <p class="section-subtitle" data-animate="fade-up" data-delay="100">Duck Stars vs Официальный Telegram</p>
+            <div class="compare__table-wrap" data-animate="fade-up" data-delay="200">
+                <table class="compare__table">
+                    <thead>
+                        <tr>
+                            <th>Количество</th>
+                            <th>Telegram</th>
+                            <th class="compare__highlight">Duck Stars</th>
+                            <th>Экономия</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>100 звёзд</td><td class="compare__old">199 ₽</td><td class="compare__new">142 ₽</td><td class="compare__save">−57 ₽</td></tr>
+                        <tr><td>500 звёзд</td><td class="compare__old">995 ₽</td><td class="compare__new">710 ₽</td><td class="compare__save">−285 ₽</td></tr>
+                        <tr><td>1 000 звёзд</td><td class="compare__old">1 990 ₽</td><td class="compare__new">1 420 ₽</td><td class="compare__save">−570 ₽</td></tr>
+                        <tr><td>5 000 звёзд</td><td class="compare__old">9 950 ₽</td><td class="compare__new">7 100 ₽</td><td class="compare__save">−2 850 ₽</td></tr>
+                        <tr><td>10 000 звёзд</td><td class="compare__old">19 900 ₽</td><td class="compare__new">14 200 ₽</td><td class="compare__save">−5 700 ₽</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- #9 Steps -->
+    <section class="steps">
+        <div class="container">
+            <h2 class="section-title" data-animate="fade-up">Как купить <span class="gradient-text">за 3 шага</span></h2>
+            <div class="steps__grid">
+                <div class="step-card tilt-card" data-animate="fade-up" data-delay="100">
+                    <div class="step-card__number">1</div>
+                    <div class="step-card__icon"><i data-lucide="send" class="icon-lg"></i></div>
+                    <h3 class="step-card__title">Откройте бота</h3>
+                    <p class="step-card__desc">Перейдите в @DuckStarsMarket_bot и запустите мини-приложение</p>
+                </div>
+                <div class="step-card tilt-card" data-animate="fade-up" data-delay="200">
+                    <div class="step-card__number">2</div>
+                    <div class="step-card__icon"><i data-lucide="user-check" class="icon-lg"></i></div>
+                    <h3 class="step-card__title">Выберите параметры</h3>
+                    <p class="step-card__desc">Введите username, количество звёзд и способ оплаты</p>
+                </div>
+                <div class="step-card tilt-card" data-animate="fade-up" data-delay="300">
+                    <div class="step-card__number">3</div>
+                    <div class="step-card__icon"><i data-lucide="check-circle" class="icon-lg"></i></div>
+                    <h3 class="step-card__title">Готово!</h3>
+                    <p class="step-card__desc">Звёзды придут в течение 1–5 минут после оплаты</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages -->
+    <section class="advantages" id="advantages">
+        <div class="container">
+            <h2 class="section-title" data-animate="fade-up">Почему <span class="gradient-text">Duck Stars</span>?</h2>
+            <p class="section-subtitle" data-animate="fade-up" data-delay="100">Нас выбирают тысячи пользователей</p>
+            <div class="advantages__grid">
+                <div class="advantage-card tilt-card" data-animate="fade-up" data-delay="100">
+                    <div class="advantage-card__icon-wrap"><i data-lucide="tag" class="icon-md"></i></div>
+                    <h3 class="advantage-card__title">Самые низкие цены</h3>
+                    <p class="advantage-card__desc">1 звезда от 1.42₽ — дешевле не найдёшь.</p>
+                </div>
+                <div class="advantage-card tilt-card" data-animate="fade-up" data-delay="200">
+                    <div class="advantage-card__icon-wrap"><i data-lucide="zap" class="icon-md"></i></div>
+                    <h3 class="advantage-card__title">Мгновенная доставка</h3>
+                    <p class="advantage-card__desc">1–5 минут после оплаты. Никакого ожидания.</p>
+                </div>
+                <div class="advantage-card tilt-card" data-animate="fade-up" data-delay="300">
+                    <div class="advantage-card__icon-wrap"><i data-lucide="shield-check" class="icon-md"></i></div>
+                    <h3 class="advantage-card__title">Безопасно</h3>
+                    <p class="advantage-card__desc">Мы не запрашиваем пароль от аккаунта.</p>
+                </div>
+                <div class="advantage-card tilt-card" data-animate="fade-up" data-delay="400">
+                    <div class="advantage-card__icon-wrap"><i data-lucide="credit-card" class="icon-md"></i></div>
+                    <h3 class="advantage-card__title">Удобная оплата</h3>
+                    <p class="advantage-card__desc">Карты, СБП — в один клик прямо в Telegram.</p>
+                </div>
+                <div class="advantage-card tilt-card" data-animate="fade-up" data-delay="500">
+                    <div class="advantage-card__icon-wrap"><i data-lucide="layout-grid" class="icon-md"></i></div>
+                    <h3 class="advantage-card__title">Всё в одном боте</h3>
+                    <p class="advantage-card__desc">Звёзды, Premium, подарки, маркет, рулетка.</p>
+                </div>
+                <div class="advantage-card tilt-card" data-animate="fade-up" data-delay="600">
+                    <div class="advantage-card__icon-wrap"><i data-lucide="headset" class="icon-md"></i></div>
+                    <h3 class="advantage-card__title">Поддержка 24/7</h3>
+                    <p class="advantage-card__desc">Решим любой вопрос быстро и качественно.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title" data-animate="fade-up">Частые <span class="gradient-text">вопросы</span></h2>
+            <div class="faq__list">
+                <div class="faq__item" data-animate="fade-up" data-delay="100">
+                    <button class="faq__question"><span>Как купить звёзды?</span><i data-lucide="chevron-down" class="faq__arrow"></i></button>
+                    <div class="faq__answer"><p>Откройте бота <a href="https://t.me/DuckStarsMarket_bot" target="_blank">@DuckStarsMarket_bot</a>, запустите мини-приложение, введите username, выберите звёзды и оплатите.</p></div>
+                </div>
+                <div class="faq__item" data-animate="fade-up" data-delay="200">
+                    <button class="faq__question"><span>Как быстро приходят звёзды и Premium?</span><i data-lucide="chevron-down" class="faq__arrow"></i></button>
+                    <div class="faq__answer"><p>1–5 минут после оплаты. В редких случаях до 15 минут.</p></div>
+                </div>
+                <div class="faq__item" data-animate="fade-up" data-delay="300">
+                    <button class="faq__question"><span>Это безопасно?</span><i data-lucide="chevron-down" class="faq__arrow"></i></button>
+                    <div class="faq__answer"><p>Полностью. Мы никогда не запрашиваем пароль. Нужен только username получателя.</p></div>
+                </div>
+                <div class="faq__item" data-animate="fade-up" data-delay="400">
+                    <button class="faq__question"><span>Можно ли продать свои звёзды?</span><i data-lucide="chevron-down" class="faq__arrow"></i></button>
+                    <div class="faq__answer"><p>Да! Раздел «Продажа звёзд» в боте. Вывод на карту или СБП.</p></div>
+                </div>
+                <div class="faq__item" data-animate="fade-up" data-delay="500">
+                    <button class="faq__question"><span>Какие способы оплаты?</span><i data-lucide="chevron-down" class="faq__arrow"></i></button>
+                    <div class="faq__answer"><p>Visa, MasterCard, МИР и СБП.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta__card" data-animate="fade-up">
+                <h2 class="cta__title">Готов <span class="gradient-text">начать</span>?</h2>
+                <p class="cta__desc">Открывай бота и покупай звёзды по лучшим ценам прямо сейчас</p>
+                <div class="cta__buttons">
+                    <a href="https://t.me/DuckStarsMarket_bot" class="btn btn--primary btn--lg" target="_blank" rel="noopener"><i data-lucide="send" class="icon-sm"></i> Открыть бота</a>
+                    <a href="https://t.me/DuckStarsMarket" class="btn btn--secondary btn--lg" target="_blank" rel="noopener"><i data-lucide="megaphone" class="icon-sm"></i> Подписаться на канал</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <svg class="footer__logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                    <span class="footer__name">DUCK STARS</span>
+                </div>
+                <div class="footer__links">
+                    <a href="https://t.me/DuckStarsMarket" target="_blank" rel="noopener">Канал</a>
+                    <a href="https://t.me/DuckStarsMarket_bot" target="_blank" rel="noopener">Бот</a>
+                    <a href="https://t.me/DuckStarsSupport" target="_blank" rel="noopener">Поддержка</a>
+                </div>
+                <p class="footer__copy">&copy; 2026 Duck Stars Market. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- #4 Sticky CTA Mobile -->
+    <div class="sticky-cta" id="stickyCta">
+        <a href="https://t.me/DuckStarsMarket_bot" class="sticky-cta__btn" target="_blank" rel="noopener">
+            <i data-lucide="send" class="icon-sm"></i>
+            Открыть бота
+        </a>
+    </div>
+
+    <!-- #25 Support Widget -->
+    <a href="https://t.me/DuckStarsSupport" class="support-widget" target="_blank" rel="noopener" aria-label="Поддержка">
+        <i data-lucide="message-circle" class="icon-md"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

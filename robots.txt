@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# ЗАМЕНИ your-domain.ru на свой домен
+# Sitemap: https://your-domain.ru/sitemap.xml
